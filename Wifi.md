@@ -12,5 +12,5 @@ Document the module completely.  Currently, this page is a place holder.
 
 ## Questions ##
 
-Please feel free to ask questions on the [forum][http://forum.reefangel.com]
+Please feel free to ask questions on the [forum](http://forum.reefangel.com)
 
