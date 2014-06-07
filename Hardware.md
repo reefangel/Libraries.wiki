@@ -6,7 +6,7 @@ Controller | Attachment | Expansion | Accessories
 [[ReefAngel Plus|ReefAngel Plus Controller]] | [[Wifi|Wifi Attachment]] | [[Expansion Hub]] | [[Dimmable Moonlight]] 
  | | [[Relay Expansion Module]] | [[Dosing Pumps]]
  | | [[RF Expansion Module]] | [[ORP Probe]]
- | | | [[PH Extension Cable]]
+ | | [[Salinity Expansion Module]] | [[PH Extension Cable]]
  | | | [[PH Probe]]
  | | | [[Socket Adapter]]
  | | | [[Temperature Extension Cable]]
