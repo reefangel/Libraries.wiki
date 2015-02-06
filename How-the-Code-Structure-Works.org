@@ -182,7 +182,7 @@ This line says call the function ReefAngel.Init, and don't send it anything, hen
 
 Same stuff here.
 
-#=BEGIN_EXAMPLE
+#+BEGIN_EXAMPLE
 // Ports toggled in Feeding Mode
     ReefAngel.FeedingModePorts = Port3Bit;
 #+END_EXAMPLE
