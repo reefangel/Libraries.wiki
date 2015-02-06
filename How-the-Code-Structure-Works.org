@@ -161,6 +161,7 @@ it will comment out the rest of your code!  In the RA Arduino editor, stuff that
 
 #+BEGIN_EXAMPLE
 void setup()
+{
 #+END_EXAMPLE
 
 Now we're getting to the fun stuff.  This starts a function called setup.  It's one of the two functions you must have in Aruduino to have a valid sketch (Arduino's word for program).
