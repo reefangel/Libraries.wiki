@@ -20,7 +20,7 @@
 11. USB cable
 
 If there is any item missing, don't hesitate to contact us at info@reefangel.com
-#### Perform initial startup
+#### Performing initial startup
 1. Plug one side of the USB cable on the programming port (micro USB port) on the left side of your RA* controller.
 2. Plug the other end into your computer.
 3. Open your browser of choice and go to http://forum.reefangel.com/webwizard
