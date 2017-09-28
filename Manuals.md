@@ -25,9 +25,9 @@ If there is any item missing, don't hesitate to contact us at info@reefangel.com
 2. Plug the other end into your computer.
 3. Open your browser of choice and go to http://forum.reefangel.com/webwizard
 4. Click the menu button on the top left corner.
-5. Click �Download Plugin�
+5. Click "Download Plugin"
 6. The plug in will be downloaded. Install it when the download is completed.
-7. You should see a blue box with �Plugin found and connected� if the plugin is installed correctly.
+7. You should see a blue box with "Plugin found and connected" if the plugin is installed correctly.
 8. Click "Menu" and select "Wizard" from the drop down list.
 9. Choose "Reef Angel Star" from the drop down list that says "No boards selected."
 10. Follow the prompt and set it up according to your own environment.
@@ -40,7 +40,7 @@ Note: Prior to connecting power to your RA* via the power adapter, your temperat
 
 At this point you have just completed the basic setup of your controller and it is ready to run your equipment!
 
-### Manual
+### [[RA* Full Manual]]
 ## Comparisons
 # Expansions
 ## Dimming Expansion
