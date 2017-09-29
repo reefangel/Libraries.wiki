@@ -1,7 +1,7 @@
 # Controllers
-## Reef Angel (RA) (discontinued)
+## Reef Angel (RA) _(discontinued)_
 ### [Product page](http://www.reefangel.com/Product_RA.html)
-## Reef Angel Plus (RA+) (discontinued)
+## Reef Angel Plus (RA+) _(discontinued)_
 ### [Product page](http://www.reefangel.com/Product_RAPlus.html)
 ## Reef Angel Star (RA*)
 ### [Product page](http://www.reefangel.com/Product_RAStar.html)
@@ -41,7 +41,7 @@ Note: Prior to connecting power to your RA* via the power adapter, your temperat
 At this point you have just completed the basic setup of your controller and it is ready to run your equipment!
 
 ### [[RA* Full Manual]]
-## Comparisons
+## [[Comparisons]]
 # Expansions
 ## Dimming Expansion
 ## Expansion Hub
