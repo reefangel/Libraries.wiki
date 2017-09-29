@@ -12,7 +12,7 @@
 |Float switch ports|2|2|2|
 |Alarm port|No|No|Yes|
 |Serial TTL port|Yes|Yes|No|
-|Output ports - Configurable (PWM 0-5VDC/PWM 010VDC/Analog 0-5VDC/Analog 0-10VDC)|0|0|4|
+|Configurable Output ports (PWM 0-5VDC/PWM 0-10VDC/Analog 0-5VDC/Analog 0-10VDC)|0|0|4|
 |Analog output 0-10VDC|Yes - Relay Box|Yes - Relay Box|Yes - On board Output ports|
 |PWM output 0-10VDC|Yes - Relay Box|Yes - Relay Box|Yes - On board Output ports|
 |Expansion ports|1|1|2|
