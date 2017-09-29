@@ -1,7 +1,7 @@
 # Controllers
-## Reef Angel (RA)
+## Reef Angel (RA) (discontinued)
 ### [Product page](http://www.reefangel.com/Product_RA.html)
-## Reef Angel Plus (RA+)
+## Reef Angel Plus (RA+) (discontinued)
 ### [Product page](http://www.reefangel.com/Product_RAPlus.html)
 ## Reef Angel Star (RA*)
 ### [Product page](http://www.reefangel.com/Product_RAStar.html)
