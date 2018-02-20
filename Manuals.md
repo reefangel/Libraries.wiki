@@ -43,6 +43,7 @@ At this point you have just completed the basic setup of your controller and it 
 ### [[RA* Full Manual]]
 ## [[Comparisons]]
 # Expansions
+## Cloud Wifi Expansion Hub
 ## Dimming Expansion
 ## Expansion Hub
 ## Humidity Expansion
