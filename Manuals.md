@@ -45,5 +45,14 @@ At this point you have just completed the basic setup of your controller and it 
 # Expansions
 ## Dimming Expansion
 ## Expansion Hub
+## Humidity Expansion
 ## I/O Expansion
+## ORP Expansion
+## PH Expansion
 ## Power Control Expansion
+## Relay Expansion
+## RF Expansion
+## Rope Leak Detector Expansion
+## Salinity Expansion
+## Water Level Expansion
+## Water Level Expansion - Multi-channel
